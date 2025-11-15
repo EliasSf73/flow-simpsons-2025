@@ -1,0 +1,9 @@
+kagglehub
+Pillow
+dotmap
+matplotlib
+clean-fid
+lpips
+torch 
+torchvision
+torchaudio 
